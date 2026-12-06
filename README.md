@@ -268,6 +268,7 @@ for a paid plan runs on Stripe, where a VAT ID can optionally be added to the in
 
 ## Links
 
+- HTML to PDF in n8n, compared: built-in nodes, an HTTP Request node or this node, and what each costs: <https://pdf.mintapis.com/n8n-html-to-pdf>
 - Docs: <https://pdf.mintapis.com/docs>
 - Dashboard: <https://pdf.mintapis.com/dashboard>
 - API source: <https://github.com/fstandhartinger/pdfmint>
